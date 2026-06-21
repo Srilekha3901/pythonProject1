@@ -1,0 +1,7 @@
+master/main - Restricted branch - we will use this branch to deploy code to production
+Release branch1 - customer pipeline(25 tables)
+Release branch1 - transaction pipeline(40 tables)
+Release 1:
+Release_customer -->
+
+sprint1 :
